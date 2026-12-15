@@ -1,7 +1,7 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://mehmetalidemirk-ux.github.io',
-  base: '/batisonrasi',
+  site: 'https://batisonrasi.com',
+  base: '/',
   trailingSlash: 'always'
 });
