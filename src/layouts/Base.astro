@@ -2,8 +2,8 @@
 import '../styles/global.css';
 const {
   title='Batı Sonrası Dünya',
-  description='Uluslararası Düzenin Krizi, ABD-Çin Rekabeti, Küresel Güney ve Türkiye',
-  image='/images/og-default.jpg'
+  description='Uluslararası Düzenin Dönüşümü, ABD-Çin Rekabeti, Küresel Güney ve Türkiye',
+  image='/images/kapak.jpg'
 } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const link=(p)=>`${base}${p.replace(/^\//,'')}`;
@@ -40,7 +40,7 @@ const nav=[['','Ana Sayfa'],['kitap/','Kitap'],['yazarlar/','Yazarlar'],['blog/'
       </a>
       <nav class="nav" aria-label="Ana menü">
         {nav.map(([href,label])=><a class={path===link(href)||path===link(href).slice(0,-1)?'active':''} href={link(href)}>{label}</a>)}
-        <span class="coming">Yakında satışta</span>
+        <span class="coming">Ocak’ta kitapçılarda</span>
       </nav>
     </div>
   </header>
