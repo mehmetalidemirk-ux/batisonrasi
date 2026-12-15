@@ -295,3 +295,13 @@
 /* v9 — Blog yazısı fotoğraflarının altındaki kaynak notu. */
 .image-credit{margin:.55rem 0 0;font:500 .74rem/1.4 Inter,sans-serif;color:var(--muted)}
 .image-credit a{color:inherit;text-underline-offset:2px}
+
+/* v10 — Gerçek kitap kapağı, okunur bölüm açıklamaları ve kitap hakkında yazılanlar. */
+.book-mock.has-cover{height:auto}
+.book-cover-img{display:block;width:100%;height:auto;border-radius:2px}
+@media(max-width:900px){.book-mock.has-cover{display:block;width:210px;transform:none;margin-top:.5rem}}
+.chapter-list details p{color:#363c41}
+.endorsement{margin:1.5rem 0 0;padding:1.6rem 1.8rem;background:rgba(255,255,255,.72);border-left:5px solid var(--magenta)}
+.endorsement p{margin:0 0 1rem;font-size:1.22rem;line-height:1.6;font-style:italic;color:#363c41}
+.endorsement footer{font:700 .92rem/1.4 Inter,sans-serif;color:var(--navy)}
+.endorsement footer span{font-weight:500;color:var(--muted)}
