@@ -316,3 +316,8 @@
 .contact-list strong{min-width:10rem;color:var(--navy)}
 .contact-list a{color:var(--navy);overflow-wrap:anywhere;text-underline-offset:3px}
 @media(max-width:650px){.section.intro{padding-top:2.4rem}.author-links span{display:block;min-width:0}}
+/* v12: sıcak krem yerine nötr, hafif soğuk kırık beyaz */
+:root{--paper:#f5f6f7;--line:#d9dde1}
+.site-header{background:rgba(245,246,247,.95)}
+.coming{background:#e4e8ec;color:#5f676e}
+.references,.endnotes{background:#eceff2}
