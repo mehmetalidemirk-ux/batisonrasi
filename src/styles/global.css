@@ -321,3 +321,24 @@
 .site-header{background:rgba(245,246,247,.95)}
 .coming{background:#e4e8ec;color:#5f676e}
 .references,.endnotes{background:#eceff2}
+/* v13: boşluk, hizalama ve mobil ince ayarlar */
+.reading>.chapter-list{margin-top:1.4rem}
+.reading>p+h2{margin-top:3.6rem}
+.section.intro,.section.endorsements{padding-bottom:2.6rem}
+.section.endorsements,.section.endorsements+.section{padding-top:2.6rem}
+.section-head h2{margin-bottom:0}
+.chapter-list summary span{flex:none;min-width:1.3rem}
+.article-content>p:first-child{font-size:inherit}
+.contact-list p.eyebrow{font-size:.76rem;font-weight:800}
+.footer-grid>div>p:first-child{margin-top:0}
+@media(max-width:650px){
+.page-hero{padding:3.6rem 0 2.8rem}
+.section{padding:3.6rem 0}
+.section.contact-note{padding:0 0 3.2rem}
+.section-head{gap:.9rem}
+.lead{font-size:1.16rem}
+.portrait-photo{width:200px}
+.contact-card{padding:1.75rem 1.5rem}
+.contact-list a{font-size:.95rem}
+}
+@media(min-width:360px) and (max-width:650px){.nav{grid-template-columns:repeat(4,auto);column-gap:.7rem}}
