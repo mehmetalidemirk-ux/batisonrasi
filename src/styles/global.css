@@ -342,3 +342,21 @@
 .contact-list a{font-size:.95rem}
 }
 @media(min-width:360px) and (max-width:650px){.nav{grid-template-columns:repeat(4,auto);column-gap:.7rem}}
+/* v14: Kitap sayfasında ön ve arka kapak; geniş ekranda metnin sağ kenarında */
+.book-covers{display:flex;gap:1.25rem;margin:2.2rem 0 0}
+.book-covers figure{margin:0;width:130px}
+.book-covers a{display:block}
+.book-covers img{display:block;width:100%;height:auto;border-radius:2px;box-shadow:0 8px 24px rgba(15,35,50,.14)}
+.book-covers figcaption{margin-top:.6rem;font:500 .78rem/1.4 Inter,sans-serif;color:var(--muted)}
+@media(min-width:1240px){
+.reading:has(>.book-covers){position:relative}
+.book-covers{position:absolute;top:.4rem;right:calc((100% - min(var(--wide),100vw - 3rem)) / 2);flex-direction:column;gap:1.5rem;margin:0}
+.book-covers figure{width:160px}
+}
+.book-covers a{cursor:zoom-in}
+.cover-dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:1.5rem;border:0;background:transparent;overflow:auto}
+.cover-dialog[open]{display:grid;place-items:center}
+.cover-dialog::backdrop{background:rgba(10,20,30,.82)}
+.cover-dialog img{display:block;width:auto;height:auto;max-width:100%;max-height:calc(100vh - 3rem);border-radius:3px;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+.cover-close{position:fixed;top:1rem;right:1rem;width:2.75rem;height:2.75rem;border:0;border-radius:50%;background:#fff;color:var(--navy);font:600 1.5rem/1 Inter,sans-serif;cursor:pointer}
+html:has(.cover-dialog[open]){overflow:hidden}
